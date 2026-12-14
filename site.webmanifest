@@ -1,0 +1,22 @@
+{
+  "name": "MyLifeVR",
+  "short_name": "MyLifeVR",
+  "description": "Live other people’s lives in VR, in your browser.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#fff8ef",
+  "theme_color": "#ff8a1f",
+  "icons": [
+    {
+      "src": "/img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

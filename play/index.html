@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c2229">
+<title>Play MyLifeVR</title>
+<link rel="canonical" href="https://www.mylifevr.com/play/">
+<link rel="stylesheet" href="../css/play.css">
+<script type="module" src="../js/main.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-label="MyLifeVR 3D view"></canvas>
+
+<div id="start" class="overlay" role="dialog" aria-labelledby="start-title">
+  <div class="card">
+    <h1 id="start-title">MyLifeVR</h1>
+    <p class="lead">Live someone else's two days: their work, their home, their choices.</p>
+    <p class="how">Point at things and select them. Look or drag to look around. Your hands can rest.</p>
+    <div class="buttons">
+      <button id="btn-start" type="button" class="primary" disabled>Loading…</button>
+      <button id="btn-vr" type="button" hidden>Enter VR</button>
+    </div>
+    <div id="load-bar" class="load" hidden><div id="load-fill" class="fill"></div></div>
+    <p id="load-text" class="load-text" aria-live="polite"></p>
+    <p id="no-webgl" class="notice" hidden>This device or browser cannot show 3D right now. Please try a recent version of Chrome, Edge, Safari, Firefox, or the Meta Quest Browser.</p>
+    <p class="note">For curiosity and learning, not professional training. Take a break every 30 minutes.</p>
+    <p class="back"><a href="/">Back to MyLifeVR</a></p>
+  </div>
+</div>
+
+<button id="btn-menu" type="button" class="corner" hidden aria-label="Open the menu">Menu</button>
+<button id="btn-turn-left" type="button" class="turn left" hidden aria-label="Turn left">&#8630;</button>
+<button id="btn-turn-right" type="button" class="turn right" hidden aria-label="Turn right">&#8631;</button>
+<div id="stats" class="stats" hidden></div>
+
+<noscript><p class="noscript">MyLifeVR needs JavaScript to show its 3D world. Please turn JavaScript on, or visit <a href="/">the MyLifeVR home page</a> to read about the lives.</p></noscript>
+</body>
+</html>

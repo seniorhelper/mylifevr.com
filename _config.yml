@@ -1,0 +1,15 @@
+# Publish settings for the static site. Nothing here is built: every page is plain HTML.
+# Keep dev tools, test scripts and notes out of the published site.
+exclude:
+  - tools
+  - docs
+  - research
+  - README.md
+  - "**/*.bak"
+  - "**/*.orig"
+  - "**/*.log"
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - node_modules

@@ -1,0 +1,34 @@
+# MyLifeVR
+
+> MyLifeVR is a browser-based virtual reality experience where you live two days in someone else's life: the work day and the life around it, with real, sourced career facts. Ten lives: firefighter, surgeon, home builder, airline pilot, chef, teacher, veterinarian, electrician, astronaut and rancher. It runs in the headset's web browser with no download, no accounts and no tracking, and is designed for comfort: seated play, hands-free gaze control and no flashing lights. Headquartered in Denver, Colorado, serving players worldwide.
+
+## Main pages
+
+- [MyLifeVR: Live Other People’s Lives in Browser VR](https://www.mylifevr.com/): Live ten other lives in VR: firefighter, surgeon, home builder and more. The work day and the life around it, with real career facts. Opens in a browser.
+- [About MyLifeVR: Live Other Lives in VR](https://www.mylifevr.com/about/): MyLifeVR is a browser VR experience where you live two days in someone else’s life, with real career facts. Headquartered in Denver, Colorado.
+- [How a House Gets Built, Step by Step](https://www.mylifevr.com/house-build/): The 21 steps of building a wood-framed house in order, from survey and foundation to framing and final inspection, with timelines and sourced facts.
+- [How It Works: Hands-Free VR in Your Browser](https://www.mylifevr.com/how-it-works/): What you need to play MyLifeVR, the three actions (point, select, flick), seated and gaze-only play, controllers, and how progress is saved on your device.
+- [Mission and Blueprints: How MyLifeVR Is Built](https://www.mylifevr.com/mission/): Our mission: help anyone try on a life before choosing one. Plus the blueprints for how each life is researched and built, with comfort rules and sources.
+- [For Schools: Career Exploration in VR](https://www.mylifevr.com/schools/): How teachers and counselors can use MyLifeVR for career exploration in one class period. Browser-based, no accounts, no student data, sourced facts.
+
+## The ten lives
+
+- [The Ten Lives: Choose a Career to Live in VR](https://www.mylifevr.com/lives/): Compare the ten lives of MyLifeVR: firefighter, surgeon, home builder, pilot, chef, teacher, vet, electrician, astronaut and rancher. Pick one to live.
+- [Airline Pilot VR Experience: Live the Life](https://www.mylifevr.com/lives/airline-pilot/): Live two days as airline captain James Okafor in VR: walkaround, checklists, takeoff and a gusty landing. Real facts on pilot pay, training and life.
+- [Astronaut VR Experience: Live on a Space Station](https://www.mylifevr.com/lives/astronaut/): Live two days as space station commander Sofia Alvarez in VR: exercise, run an experiment, dock a cargo ship, walk in space. Real NASA facts included.
+- [Chef VR Experience: Run a Bistro Kitchen](https://www.mylifevr.com/lives/chef/): Live two days as chef-owner Elena Rossi in VR: shop the market, prep, cook to safe temperatures and run the pass. Real facts on chef pay and training.
+- [Electrician VR Experience: Live the Life](https://www.mylifevr.com/lives/electrician/): Live two days as electrician Andre Williams in VR: lock out, wire a receptacle, trace a dead circuit. Real facts on electrician pay and apprenticeship.
+- [Firefighter VR Experience: Live the Life](https://www.mylifevr.com/lives/firefighter/): Live a 24-hour shift as firefighter Marcus Reed in VR: check the rig, gear up, answer the call. Plus real facts on pay, training and the job itself.
+- [Home Builder VR: Build a House, Live the Life](https://www.mylifevr.com/lives/home-builder/): Live the life of lead carpenter Maya Torres in VR: stake the lot, pour the foundation, frame and raise a wall. Real building facts, pay and training.
+- [Rancher VR Experience: Live the Ranch Life](https://www.mylifevr.com/lives/rancher/): Live two days as cattle rancher Jack Lawson in VR: dawn chores, count the herd, mend fence, move cattle before a storm. Real facts on ranching work.
+- [Surgeon VR Experience: Scrub In, Live the Life](https://www.mylifevr.com/lives/surgeon/): Live two days as surgeon Dr. Priya Nair in VR: scrub in, run the safety checklist, steady the camera. With real facts on training, pay and the work.
+- [Teacher VR Experience: Lead a Classroom](https://www.mylifevr.com/lives/teacher/): Live two days as third-grade teacher Daniel Kim in VR: set up the room, teach fractions, spot who needs help. Real facts on teacher pay and training.
+- [Veterinarian VR Experience: Live the Life](https://www.mylifevr.com/lives/veterinarian/): Live two days as veterinarian Dr. Hannah Brooks in VR: examine a puppy, read an X-ray, calm a worried owner. Real facts on vet pay and training.
+
+## Safety, privacy and help
+
+- [Accessibility: Seated and Gaze-Only VR](https://www.mylifevr.com/accessibility/): What MyLifeVR supports: seated play, gaze-only control, captions for all speech, large text and a no-flashing design. Known limits and how to report barriers.
+- [Contact MyLifeVR and Report a Problem](https://www.mylifevr.com/contact/): Reach MyLifeVR by phone at 1-800-481-8638 or by mail in Denver, Colorado. How to report a bug, a wrong fact, or a comfort problem in the VR experience.
+- [Privacy Policy: No Accounts, No Tracking](https://www.mylifevr.com/privacy/): MyLifeVR has no accounts, ads, analytics or cookies. Progress and settings are stored only in your browser on your device. Read the full privacy policy.
+- [Comfort and Safety in VR](https://www.mylifevr.com/safety/): How MyLifeVR is designed for comfort: no flashing lights, seated play, no forced motion, short sessions. Plus photosensitivity, breaks and age guidance.
+- [Terms of Use](https://www.mylifevr.com/terms/): Plain-language terms for MyLifeVR: educational entertainment, not professional training or advice. Health and safety, acceptable use and legal terms.
